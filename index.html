@@ -1,48 +1,419 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Inicio | Lorem Ipsum</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link href="estilo.css" rel="stylesheet">
+
+  <title>Rheinmetall | Inicio</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="estilo.css">
 </head>
+
 <body>
-<nav class="navbar navbar-expand-lg bg-light">
-  <div class="container">
-    <a class="navbar-brand fw-bold" href="index.html">LOREM IPSUM</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
-    <div class="collapse navbar-collapse" id="menu">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
-        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
-        <li class="nav-item"><a class="nav-link" href="contactos.html">Contacto</a></li>
-      </ul>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+      <a class="navbar-brand fw-bold" href="index.html">
+        RHEINMETALL
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menuPrincipal"
+        aria-controls="menuPrincipal"
+        aria-expanded="false"
+        aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">
+              Inicio
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="nosotros.html">
+              Nosotros
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contactos.html">
+              Contacto
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
     </div>
-  </div>
-</nav>
-<main>
-  
-  <div id="carrusel" class="carousel slide banner" data-bs-ride="carousel">
-    <div class="carousel-inner text-center">
-      <div class="carousel-item active"><h1 class="fw-bold">Lorem ipsum dolor sit amet</h1><p class="lead">Consectetur adipiscing elit, sed do eiusmod tempor.</p><a class="btn btn-light" href="nosotros.html">Lorem ipsum</a></div>
-      <div class="carousel-item"><h2 class="fw-bold">Sed ut perspiciatis</h2><p class="lead">Unde omnis iste natus error sit voluptatem.</p><a class="btn btn-outline-light" href="contactos.html">Lorem ipsum</a></div>
-      <div class="carousel-item"><h2 class="fw-bold">At vero eos et accusamus</h2><p class="lead">Et iusto odio dignissimos ducimus qui blanditiis.</p><a class="btn btn-light" href="contactos.html">Lorem ipsum</a></div>
+  </nav>
+
+  <main>
+    <section aria-label="Presentación de la empresa">
+
+      <div
+        id="carruselPrincipal"
+        class="carousel slide"
+        data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carruselPrincipal"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Diapositiva 1">
+            
+            </button>
+
+          <button
+            type="button"
+            data-bs-target="#carruselPrincipal"
+            data-bs-slide-to="1"
+            aria-label="Diapositiva 2">
+            </button>
+
+          <button
+            type="button"
+            data-bs-target="#carruselPrincipal"
+            data-bs-slide-to="2"
+            aria-label="Diapositiva 3">
+          </button>
+        </div>
+
+        <div class="carousel-inner">
+
+          <div class="carousel-item active bg-dark text-white">
+            <div class="container py-5">
+              <div class="row align-items-center py-5">
+
+                <div class="col-md-8 offset-md-1">
+                  <p class="text-uppercase fw-bold text-danger">
+                    Experiencia desde 1889
+                  </p>
+
+                  <h1 class="display-4 fw-bold">
+                    Tecnología para un mundo en transformación
+                  </h1>
+
+                  <p class="lead">
+                    Experiencia industrial y soluciones para los desafíos
+                    actuales de seguridad y defensa.
+                  </p>
+
+                  <a href="nosotros.html" class="btn btn-danger btn-lg mt-2">
+                    Conoce nuestra historia
+                  </a>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item bg-secondary text-white">
+            <div class="container py-5">
+              <div class="row align-items-center py-5">
+
+                <div class="col-md-8 offset-md-1">
+                  <p class="text-uppercase fw-bold">
+                    Movilidad y tecnología
+                  </p>
+
+                  <h2 class="display-4 fw-bold">
+                    Soluciones para distintos entornos
+                  </h2>
+
+                  <p class="lead">
+                    Sistemas terrestres, digitales, aéreos y navales
+                    forman parte de nuestras áreas de actividad.
+                  </p>
+
+                  <a href="#areas" class="btn btn-light btn-lg mt-2">
+                    Explorar áreas
+                  </a>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item bg-dark text-white">
+            <div class="container py-5">
+              <div class="row align-items-center py-5">
+
+                <div class="col-md-8 offset-md-1">
+                  <p class="text-uppercase fw-bold text-danger">
+                    Presencia internacional
+                  </p>
+
+                  <h2 class="display-4 fw-bold">
+                    Una trayectoria que mira al futuro
+                  </h2>
+
+                  <p class="lead">
+                    Desde Düsseldorf hacia el mundo, con una historia
+                    vinculada a la ingeniería y la industria.
+                  </p>
+
+                  <a href="contactos.html" class="btn btn-outline-light btn-lg mt-2">
+                    Ir a contacto
+                  </a>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carruselPrincipal"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carruselPrincipal"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+
+      </div>
+    </section>
+
+    <section class="container py-5">
+
+      <div class="row align-items-center g-4">
+
+        <div class="col-lg-7">
+          <p class="text-danger text-uppercase fw-bold">
+            Sobre Rheinmetall
+          </p>
+
+          <h2 class="display-6 fw-bold">
+            Experiencia industrial con presencia internacional
+          </h2>
+
+          <p class="lead">
+            Rheinmetall es un grupo tecnológico alemán con sede en Düsseldorf.
+          </p>
+
+          <p>
+            Fundada en 1889, la empresa desarrolla productos y servicios
+            para los sectores de seguridad y defensa. Su actividad reúne
+            experiencia industrial, ingeniería y tecnología en diferentes
+            áreas de especialización.
+          </p>
+
+          <a href="nosotros.html" class="btn btn-dark">
+            Descubrir nuestra trayectoria
+            <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="bg-light border-start border-danger border-5 p-4">
+            <p class="text-uppercase fw-bold text-secondary mb-2">
+              Nuestra trayectoria
+            </p>
+
+            <p class="display-3 fw-bold mb-1">1889</p>
+
+            <p class="mb-0">
+              Año de fundación en Alemania.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="bg-dark text-white py-5">
+      <div class="container">
+
+        <div class="row text-center g-4">
+
+          <div class="col-md-4">
+            <i class="bi bi-calendar3 fs-1 text-danger" aria-hidden="true"></i>
+            <h2 class="h3 fw-bold mt-2">1889</h2>
+            <p class="mb-0">Año de fundación</p>
+          </div>
+
+          <div class="col-md-4">
+            <i class="bi bi-geo-alt fs-1 text-danger" aria-hidden="true"></i>
+            <h2 class="h3 fw-bold mt-2">Düsseldorf</h2>
+            <p class="mb-0">Sede principal en Alemania</p>
+          </div>
+
+          <div class="col-md-4">
+            <i class="bi bi-globe2 fs-1 text-danger" aria-hidden="true"></i>
+            <h2 class="h3 fw-bold mt-2">Internacional</h2>
+            <p class="mb-0">Actividad en distintos mercados</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="areas" class="container py-5">
+
+      <div class="row mb-4">
+        <div class="col-lg-8">
+          <p class="text-danger text-uppercase fw-bold">
+            Nuestras actividades
+          </p>
+
+          <h2 class="display-6 fw-bold">
+            Tecnología en diferentes ámbitos
+          </h2>
+
+          <p class="lead">
+            Conoce las principales áreas de actividad del grupo.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-6 col-lg-4">
+          <div class="border-top border-danger border-3 pt-3">
+            <i class="bi bi-gear fs-2 text-danger" aria-hidden="true"></i>
+            <h3 class="h4 fw-bold mt-2">Sistemas terrestres</h3>
+            <p>
+              Vehículos y soluciones de movilidad para distintos
+              requerimientos operativos.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="border-top border-danger border-3 pt-3">
+            <i class="bi bi-cpu fs-2 text-danger" aria-hidden="true"></i>
+            <h3 class="h4 fw-bold mt-2">Sistemas digitales</h3>
+            <p>
+              Tecnologías electrónicas y digitales para conectar
+              sistemas y facilitar la gestión de información.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="border-top border-danger border-3 pt-3">
+            <i class="bi bi-cloud fs-2 text-danger" aria-hidden="true"></i>
+            <h3 class="h4 fw-bold mt-2">Defensa aérea</h3>
+            <p>
+              Sistemas y servicios destinados al ámbito de la
+              seguridad y la defensa aérea.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="border-top border-danger border-3 pt-3">
+            <i class="bi bi-water fs-2 text-danger" aria-hidden="true"></i>
+            <h3 class="h4 fw-bold mt-2">Sistemas navales</h3>
+            <p>
+              Soluciones tecnológicas para el ámbito marítimo
+              y la construcción naval.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="border-top border-danger border-3 pt-3">
+            <i class="bi bi-building-gear fs-2 text-danger" aria-hidden="true"></i>
+            <h3 class="h4 fw-bold mt-2">Producción industrial</h3>
+            <p>
+              Desarrollo y fabricación de productos para el sector
+              de defensa, incluidos armamento y municiones.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="bg-light py-5">
+      <div class="container">
+
+        <div class="row align-items-center g-4">
+
+          <div class="col-lg-8">
+            <p class="text-danger text-uppercase fw-bold">
+              Conoce más
+            </p>
+
+            <h2 class="fw-bold">
+              Una historia de industria y tecnología
+            </h2>
+
+            <p class="mb-lg-0">
+              Descubre la trayectoria de la empresa y las personas
+              que forman parte de su dirección.
+            </p>
+          </div>
+
+          <div class="col-lg-4 text-lg-end">
+            <a href="nosotros.html" class="btn btn-danger btn-lg">
+              Sobre nosotros
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+
+      <div class="row align-items-center g-3">
+
+        <div class="col-md-6">
+          <p class="fw-bold mb-1">RHEINMETALL</p>
+          <p class="small mb-0">Proyecto académico no oficial.</p>
+        </div>
+
+        <div class="col-md-6 text-md-end">
+          <a class="text-white me-3" href="index.html">Inicio</a>
+          <a class="text-white me-3" href="nosotros.html">Nosotros</a>
+          <a class="text-white" href="contactos.html">Contacto</a>
+        </div>
+
+      </div>
+
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span></button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Siguiente</span></button>
-  </div>
-  <section class="container py-5">
-    <h2 class="text-center text-uppercase fw-bold mb-4">Lorem ipsum</h2>
-    <div class="row g-4 text-center">
-      <div class="col-md-4"><i class="bi bi-star fs-1" aria-hidden="true"></i><h3>Lorem</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
-      <div class="col-md-4"><i class="bi bi-heart fs-1" aria-hidden="true"></i><h3>Ipsum</h3><p>Sed do eiusmod tempor incididunt ut labore et dolore.</p></div>
-      <div class="col-md-4"><i class="bi bi-globe fs-1" aria-hidden="true"></i><h3>Dolor</h3><p>Ut enim ad minim veniam, quis nostrud exercitation.</p></div>
-    </div>
-  </section>
-</main>
-<footer class="py-4 mt-5"><div class="container text-center"><p class="mb-0">Lorem ipsum dolor sit amet · 2026</p></div></footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+
 </body>
 </html>
